@@ -1,0 +1,152 @@
+    /* rimozione margini e padding predefiniti con impostazioni box-sizing per layout responsive */
+*{  
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    /* contenitore principale con layout grid ad una colonna e quattro righe(header, main, fronte, footer), 
+       impostazioni responsive, limiti max /min e centratura automatica */
+.contenitore{ 
+    width: 100%;
+    max-width: 1200px;
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: rgb(239, 249, 227);
+    margin: 0 auto;
+    display: grid; 
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto auto;
+}
+
+    /* sez.1 "header" - barra superiore con logo, titolo e link di navigazione, layout flessibile e responsive */
+.testata{ 
+    background-color:rgb(47, 88, 107);
+    display:flex;
+    border-radius: 5px; /*stilizzata*/
+    justify-content:space-between;
+    align-items:center;
+    gap: 25px;
+    padding: 25px 40px 25px 25px;
+    flex-wrap: wrap; /* per adattarsi a schermi piccoli*/
+    margin-bottom: 4px;
+}
+
+    /* Logo personalizzato con effetto ombra */
+.logo { 
+    filter: grayscale(10%);
+    width: 170px;
+    border-radius: 5px; /*stilizzata*/
+    margin: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+    /*titolo e sottotitolo visibilita chiara, leggibile, con buona spaziatura interna*/
+.titolo { 
+    font-size: 2.3rem;
+    font-weight:bold;
+    color:white;
+    line-height: 1.4;
+    padding: 16px 22px;
+}
+
+.sottotitolo {
+    display: block;
+    text-align: left;
+    color:white;
+    font-size: 1.6rem;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+    /* menu di Navigazione uniforme, padding ed effetto hover  */
+.testata a { 
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    color:white;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px; /*stilizzata*/ 
+}
+
+.testata a:hover{
+    background-color: rgba(255,255,255,0.2)
+}
+
+    /* sez.2 "main" - menu con immagini cliccabili, layout flessibile e centrato */
+.menu {
+    background-color: rgba(80, 90, 100, 0.9);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap; /* per schermi piccoli*/
+    font-size: 1.1rem;
+    color:white;
+    line-height: 1.4;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 4px;
+} 
+
+    /* impostazioni img responsive con clamp(), effetto hover con zoom e trasparenza */
+.menu-img {
+    margin: 2px;
+    width: clamp(120px, 25vw, 170px);
+    height: auto;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.menu-img:hover {
+    transform:scale(1.05);
+    opacity: 0.7;
+}
+ 
+    /* sez.3) "fronte" - impostazioni immagine di sfondo con pulsante di download centrale sovrapposto */
+.fronte {
+    position: relative;
+    overflow: hidden;    
+    border-radius: 5px;
+    margin-bottom: 4px;       
+}
+
+.fronte img {
+    display: block;
+    width: 100%;
+    height: auto
+}
+    /*pulsante di download posizione centarle e fissa*/
+.btn-download {
+    position: absolute; 
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(47, 88, 107);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight:bold;
+    opacity: 0.85;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+.btn-download:hover {
+    background-color: rgb(101, 118, 108);
+    opacity: 1;
+}
+
+
+    /* sez.4 "footer" - testo centrato */
+.footer{ 
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 1rem;
+    background-color:rgba(80, 90, 100, 0.9);
+    border-radius: 5px;
+}

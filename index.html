@@ -1,0 +1,75 @@
+<!--sviluppo codice in html5-->
+<!DOCTYPE html>
+
+<!-- imposto la lingua italiana -->
+<html lang="it"> 
+<!-- >head> 1° tag figlio di html, struttura non visibile della pagina-->
+<head>
+    <!-- i due Meta-tag contenenti la codifica e la reattività della pagina -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- collegamento link al file .CSS esterno -->
+    <link rel="stylesheet" href="style.css"> 
+    
+    <!-- titolo del documento -->
+    <title>Layout Pagina</title>
+</head>
+<!-- <body> 2° tag figlio di html, elementi visibili sulla pagina -->
+<body>
+    <!-- classe <div> contenitore --> 
+    <div class= "contenitore">
+
+        <!-- sez.1 Header -->
+        <div class="testata">
+
+            <!-- logo, titolo, sottotitolo e link di navigazione-->
+            <img src="immagini/Logo.png" alt="logo" class="logo">
+            <h1 class="titolo">
+                Consorzio di Bonifica della Pianura di Ferrara <br>
+            </h1>
+
+            <p class="sottotitolo">
+                Il nostro Impegno per il Territorio e L'Ambiente <br> al Servizio di una Società più Sostenibile
+            </p> 
+            
+            <!-- <nav> = link di navigazione con esempio: <a href= "index.html">HOME</a>. raffigurante il collegamento alla pagine HOME del sito -->
+            <nav>
+                <a href="index.html">HOME</a> 
+                <a href="">CHI SIAMO</a>
+                <a href="">REPORT</a>
+                <a href="">CONTATTI</a>
+            </nav>
+        </div>
+
+        <!-- sez.2 main - menu immagini cliccabili, testo -->
+            <h2 class="menu">
+                <img src="immagini/1.png" class="menu-img" alt="">
+                <img src="immagini/2.png" class="menu-img" alt="">
+                <img src="immagini/3.png" class="menu-img" alt="">
+                <img src="immagini/4.png" class="menu-img" alt="">
+                <img src="immagini/5.png" class="menu-img" alt="">
+                <img src="immagini/6.png" class="menu-img" alt="">
+
+                Consulta il nostro Report di Sostenibilità per scoprire le azioni intraprese dal Consorzio a tutela dell'ambiente e del territorio <br> oltre 110 milioni di euro investiti per raggiungere gli obiettivi strategici (SDGs) di Agenda 2030
+            </h2>       
+      
+        <!-- sez.3 fronte - immagine principale di sfondo, pulsante download -->
+        <div class="fronte">
+            <img src="immagini/3.jpg" alt= "immagine frontale">
+
+            <!-- pulsante download report_sostenibilita_2023 -->
+                <a href= "report_sostenibilità_2023.pdf" download class= "btn-download">
+                Scarica il Report di Sostenibilità 2023
+                </a>
+        </div>
+        
+        <!-- sez.4 footer - barra inferiore con dati azienda/Copyright -->
+        <div class="footer">
+            <p>&copy; 2025 Consorzio di Bonifica della Pianura di Ferrara - Designed by: Salvatore Pastaro</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
